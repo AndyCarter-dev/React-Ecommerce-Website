@@ -1,16 +1,15 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { faArrowLeft, faStar } from '@fortawesome/free-solid-svg-icons';
+import { faArrowLeft } from '@fortawesome/free-solid-svg-icons';
 import Rating from '../components/ui/Rating';
 import Price from '../components/ui/Price';
 import Book from '../components/ui/Book';
-import { useState } from 'react';
+
 
 const Bookinfo = ({books, addToCart, cart}) => {
     const {id} = useParams();
     const book = books.find(book => +book.id === +id);
-    const [added, setAdded] = useState(false);
     function addBooktoCart(book){
         addToCart(book);
     }

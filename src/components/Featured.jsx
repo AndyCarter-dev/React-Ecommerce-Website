@@ -1,6 +1,4 @@
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React from 'react';
-import { faStar, faStarHalfAlt } from '@fortawesome/free-solid-svg-icons';
 import Book from './ui/Book';
 import { books } from '../data';
 

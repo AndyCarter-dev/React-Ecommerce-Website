@@ -9,7 +9,7 @@ const Footer = () => {
                 <div className="row row__column">
         <Link to="/">
         <figure clasName="footer__logo">
-            <img src={Logo} className ="footer__logo--img" />
+            <img src={Logo} className ="footer__logo--img" alt=''/>
             </figure>
         </Link>
         <div className="footer__list">

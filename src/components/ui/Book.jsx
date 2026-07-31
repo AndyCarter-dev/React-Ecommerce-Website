@@ -1,6 +1,4 @@
 import React, { useEffect, useState } from "react";
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faStar, faStarHalfAlt } from '@fortawesome/free-solid-svg-icons';
 import { Link } from "react-router-dom";
 import Rating from "./Rating";
 import Price from "./Price";
@@ -28,7 +26,8 @@ useEffect(() => {
           <Link to={`/books/${book.id}`}>
             <figure className="book__img--wrapper">
               <img src={img.src} 
-              className="book__img" 
+              className="book__img"
+              alt="" 
                />
             </figure>
           </Link>
